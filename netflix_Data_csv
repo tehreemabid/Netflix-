@@ -1,0 +1,301 @@
+﻿show_id,title,type,platform,country,release_year,genre,age_rating,duration,imdb_rating,trp_rating,estimated_viewers_millions,date_added
+S001,The Great Indian Kapil Show,TV Show,Netflix,India,2024,Talk Show,U/A 13+,3 Seasons,7.2,8.8,12.4,2025-07-21
+S002,Indian Idol,TV Show,Sony Entertainment Television,India,2004,Reality / Singing,U,15 Seasons,6.8,9.1,14.2,2020-05-31
+S003,Lock Upp,TV Show,Netflix,India,2022,Reality / Competition,U/A 16+,1 Season,6.2,8.4,10.8,2021-06-01
+S004,Koffee with Karan,TV Show,JioHotstar,India,2004,Talk Show,,9 Seasons,6.3,7.9,8.6,2025-08-19
+S005,  stranger things ,TV Show,Netflix,USA ,2016,Sci fi / drama,TV-14,5 Seasons,8.7,8.1,11.5,2023-09-21
+S006,Wednesday,TV Show,Netflix,,2022,Comedy / Mystery,TV-14,2 Seasons,8.0,8.5,13.1,2021-02-15
+S007,Money Heist,TV Show,Netflix,Spain,2017,Crime / Thriller,TV-MA,5 Parts,8.2,8.0,10.2,2024-12-08
+S008,Squid Game,TV Show,Netflix,South Korea,2021,Thriller / Drama,TV-MA,2 Seasons,8.0,9.0,15.5,2021-02-12
+S009,The Crown,TV Show,Netflix,United Kingdom,2016,,TV-MA,6 Seasons,8.6,6.9,6.8,2025-11-24
+S010,Bridgerton,TV Show,Netflix,United States,2020,Romance / Drama,TV-MA,3 Seasons,7.4,7.8,9.4,2025-02-14
+S011,Never Have I Ever,TV Show, netflix ,United States,2020,Comedy / Drama,TV 14,4 Seasons,7.8,6.8,5.2,2020-03-03
+S012,Delhi Crime,TV Show,Netflix,India,2019,Crime / Drama,TV-MA,2 Seasons,8.5,7.5,6.7,2021-08-13
+S013,Sacred Games,TV Show,Netflix,India,2018,Crime / Thriller,TV-MA,2 Seasons,8.5,7.9,8.1,2024-08-06
+S014,Mismatched,TV Show,Netflix,India,2020,Romance / Comedy,U/A 13+,3 Seasons,5.9,6.7,5.6,2021-09-24
+S015,The Railway Men,TV Show,Netflix,India,2023,Drama / History,U/A 16+,1 Season,8.5,7.4,6.4,2020-11-02
+S016,Heeramandi,TV Show,Netflix,India,2024,Period Drama,TV-MA,1 Season,6.4,7.6,8.0,2025-04-07
+S017,Jamtara,TV Show,Netflix,India,2020,Crime / Drama,TV-MA,2 Seasons,7.3,6.9,5.8,2022-12-21
+S018,Little Things,TV Show,Netflix,India,2016,Romance / Comedy,,4 Seasons,8.2,6.5,4.9,2023-10-18
+S019,Kota Factory,TV Show,Netflix,,2019,Drama,U/A 13+,3 Seasons,9.0,7.8,7.5,2024-06-16
+S020,The Family Man,TV Show,Prime Video,India,2019,Action / Drama,U/A 16+,2 Seasons,8.7,8.7,11.2,2020-11-24
+S021,Panchayat,TV Show,Prime Video,India,2020,Comedy / Drama,U/A 13+,3 Seasons,9.0,8.4,10.1,2023-09-07
+S022,Mirzapur,TV Show,Prime Video,Indai,2018,Crime/Thriller ,TV-MA,3 Seasons,8.4,8.6,10.7,2025-12-25
+S023,Made in Heaven,TV Show,Prime Video,India,2019,Drama,TV-MA,2 Seasons,8.2,7.1,5.9,2024-04-05
+S024,Aspirants,TV Show,YouTube / TVF,India,2021,,U/A 13+,2 Seasons,9.2,7.7,7.3,2023-07-21
+S025,Shark Tank India,TV Show,SonyLIV,India,2021,Business Reality,U,4 Seasons,7.6,8.2,10.6,2025-06-21
+S026,kaun banega crorepati,TV Show,Sony ent. television,India,2000,Quiz Show,U,16 Seasons,7.8,8.9,13.8,2020-05-27
+S027,Taarak Mehta Ka Ooltah Chashmah,TV Show,Sony SAB,India,2008,Comedy,U,4000+ Episodes,8.1,8.3,12.1,2020-10-07
+S028,Bigg Boss,TV Show,Colors TV,India,2006,Reality / Competition,U/A 16+,18 Seasons,5.1,9.2,16.0,2022-08-19
+S029,Dance Plus,TV Show,Star Plus,India,2015,Dance Reality,U,6 Seasons,7.0,7.8,9.2,2023-03-23
+S030,The Voice India,TV Show,&TV,,2015,Singing Reality,U,3 Seasons,6.9,7.2,7.8,2022-07-20
+S031,MasterChef India,TV Show,Sony Entertainment Television,India,2010,Cooking Reality,U,8 Seasons,7.1,8.0,9.8,2021-01-05
+S032,Kaala Paani,TV Show,Netflix,India,2023,Survival / Drama,,1 Season,7.6,6.8,5.7,2024-11-12
+S033,Rana Naidu,TV Show,Netflix,India,2023,Crime / Drama,TV-MA,2 Seasons,7.0,7.3,6.9,2021-02-07
+S034,Kohrra,TV Show,Netflix,India,2023,Crime / Mystery,TV-MA,1 Season,7.5,7.0,5.5,2021-02-15
+S035,Dahaad,TV Show,Prime Video,India,2023,Crime / Thriller,TV-MA,1 Season,7.6,7.2,6.1,2024-12-22
+S036,Farzi,TV Show,Prime Video,India,2023,Crime / Comedy,TV-MA,1 Season,8.3,8.3,10.0,2021-11-12
+S037,Aarya,TV Show,JioHotstar,India,2020,Crime / Drama,TV-MA,3 Seasons,7.8,7.5,7.1,2023-05-11
+S038,Special OPS,TV Show,JioHotstar,India,2020,Spy / Thriller,U/A 16+,2 Seasons,8.6,7.9,8.4,2020-04-28
+S039,The Night Manager,TV Show,Disney+ Hotstar,India,2023,,U/A 16+,1 Season,7.6,7.7,8.0,2020-07-07
+S040,A Suitable Boy,TV Show,Netflix,India,2020,Romance / Drama,TV-14,1 Season,6.1,6.4,4.7,2023-08-21
+S041,The Witcher,TV Show,Netflix,Poland,2021 ,Fantasy / Drama,TV-14,1 Season,5.6,5.8,4.9,2020-08-17
+S042,Lupin,TV Show,Netflix,France,2022,Crime / Mystery,PG-13,2 Seasons,5.8,6.6,2.4,2023-04-16
+S043,You,Movie,Netflix,United States,2015,Thriller / Drama,PG-13,Movie: 125 min,7.7,7.3,11.3,2024-01-08
+S044,Dark,TV Show,Netflix,Germany,2018,Sci-Fi / Mystery,TV-MA,2 Seasons,7.2,5.9,13.3,2024-03-15
+S045,Ozark,TV Show,Netflix,,2023,Crime / Drama,U/A 16+,3 Seasons,6.8,5.3,14.4,2024-10-30
+S046,The Good Place,TV Show,Netflix,United States,2013,Comedy,TV-14,3 Seasons,6.9,6.3,6.5,2021-08-19
+S047,The Queen's Gambit,Movie,Netflix,United States,2024,Drama,TV-14,Movie: 110 min,8.2,7.1,14.7,2022-09-27
+S048,One Piece,TV Show,Netflix,Japan,2013,Adventure,PG-13,3 Seasons,6.6,7.6,13.5,2025-12-15
+S049,The Glory,TV Show,Netflix,South Korea,2021,Drama,TV-MA,3 Seasons,8.1,4.7,5.0,2024-08-14
+S050,All of Us Are Dead,TV Show,Netflix,South Korea,2013,Horror / Drama,TV-MA,3 Seasons,8.7,6.4,7.9,2022-01-07
+S051,Emily in Paris,TV Show,Netflix,United States,2014,Comedy / Romance,U/A 13+,1 Season,6.8,7.8,11.1,2021-11-27
+S052,Lust Stories,TV Show,Netflix,India,2021,Drama,TV-MA,3 Seasons,7.5,5.7,8.0,2021-12-18
+S053,Bulbbul,TV Show,Netflix,India,2022,Horror / Drama,PG-13,1 Season,6.3,6.1,12.0,2020-11-19
+S054,Darlings,Movie,Netflix,India,2015,,TV-14,Movie: 125 min,8.5,6.5,2.9,2024-04-15
+S055,Jaane Jaan,Movie,Netflix,India,2023,Mystery / Thriller,U/A 13+,Movie: 110 min,6.3,6.9,13.5,2022-09-13
+S056,Chor Nikal Ke Bhaga,Movie,Netflix,India,2014,Thriller,U/A 13+,Movie: 125 min,6.0,8.2,9.0,2025-07-31
+S057,RRR,Movie,Netflix,India,2018,Action,PG-13,Movie: 125 min,7.0,5.6,15.0,2021-08-09
+S058,Gangubai Kathiawadi,TV Show,Netflix,India,2019,Drama,TV-14,2 Seasons,,8.7,4.0,2022-08-09
+S059,Jawan,Movie,Netflix,India,2024,Action,U/A 16+,Movie: 110 min,7.7,6.4,9.7,2025-03-03
+S060,Dunki,TV Show,Netflix,India,2020,Comedy / Drama,,1 Season,9.1,8.7,2.1,2022-11-06
+S061,The Gray Man,TV Show,Netflix,United States,2022,Action,PG-13,3 Seasons,8.3,8.3,6.4,2025-02-25
+S062,Extraction,TV Show,Netflix,United States,2018,Action,TV-MA,3 Seasons,7.2,9.2,13.4,2022-11-11
+S063,Enola Holmes,Movie,Netflix,United Kingdom,2020,Mystery,TV-MA,Movie: 125 min,7.4,5.0,10.1,2020-02-08
+S064,Glass Onion,Movie,Netflix,United States,2021,Mystery,TV-MA,Movie: 125 min,6.1,8.2,9.0,2025-03-20
+S065,Red Notice,TV Show,Netflix,United States,2012,Action / Comedy,PG-13,3 Seasons,6.7,4.6,14.1,2023-03-24
+S066,The Adam Project,Movie,Netflix,United States,2015,Sci-Fi,TV-14,Movie: 110 min,6.4,7.3,3.0,2021-10-09
+S067,The Umbrella Academy,Movie,Netflix,,2013,Fantasy,PG-13,Movie: 125 min,8.3,5.1,8.2,2020-10-29
+S068,Black Mirror,Movie,Netflix,United Kingdom,2014,Sci-Fi,U/A 13+,Movie: 125 min,7.5,7.5,14.5,2024-12-14
+S069,Peaky Blinders,TV Show,Netflix,United Kingdom,2024,Crime / Drama,TV-MA,3 Seasons,8.1,6.5,10.7,2023-11-16
+S070,Vikings: Valhalla,TV Show,Netflix,Canada,2019,Historical Drama,PG-13,1 Season,7.2,5.7,2.8,2023-05-10
+S071,The Witcher,TV Show,Netflix,Poland,2021,Fantasy / Drama,PG-13,1 Season,6.4,5.6,2.9,2024-10-03
+S072,Lupin,TV Show,Netflix,France,2015,Crime / Mystery,TV-14,2 Seasons,8.9,8.7,2.9,2022-10-21
+S073,You,Movie,Netflix,United States,2016,Thriller / Drama,U/A 16+,2 season,6.3,5.1,14.2,2025-02-14
+S074,Dark,TV Show,Netflix,Germany,2021,Sci-Fi / Mystery,U/A 16+,1 Season,6.4,6.8,7.3,2023-05-22
+S075,Ozark,TV Show,Netflix,United States,2013,Crime / Drama,U/A 16+,1 Season,6.8,6.5,13.2,2022-03-26
+S076,The Good Place,TV Show,Netflix,United States,2022,Comedy,TV-14,1 Season,5.7,8.1,12.4,2024-04-24
+S077,The Queen's Gambit,TV Show,Netflix,United States,2015,Drama,TV-MA,3 Seasons,6.2,6.7,7.5,2025-06-02
+S078,One Piece,Movie,Netflix,Japan,2019,Adventure,TV-MA,Movie: 125 min,8.7,4.9,12.5,2021-03-12
+S079,The Glory,TV Show,Netflix,South Korea,2013,,TV-14,1 Season,7.9,7.1,2.2,2022-08-29
+S080,All of Us Are Dead,Movie,Netflix,South Korea,2024,Horror / Drama,TV-MA,Movie: 110 min,6.1,6.9,4.8,2024-04-11
+S081,Emily in Paris,Movie,Netflix,United States,2012,Comedy / Romance,TV-MA,Movie: 110 min,6.9,9.3,5.4,2024-01-10
+S082,Lust Stories,Movie,Netflix,India,2016,Drama,U/A 16+,Movie: 110 min,8.1,8.1,12.2,2023-04-26
+S083,Bulbbul,Movie,Netflix,India,2014,Horror / Drama,,Movie: 125 min,6.6,9.2,9.5,2023-04-24
+S084,Darlings,Movie,Netflix,India,2012,Comedy / Drama,U/A 13+,Movie: 125 min,5.7,7.4,8.5,2020-03-30
+S085,Jaane Jaan,Movie,Netflix,India,2014,Mystery / Thriller,TV-14,Movie: 125 min,9.1,4.9,4.4,2024-06-09
+S086,Chor Nikal Ke Bhaga,Movie,Netflix,India,2013,Thriller,TV-MA,Movie: 125 min,7.0,9.1,9.4,2023-01-29
+S087,RRR,Movie,Netflix,India,2021,Action,TV-14,Movie: 125 min,7.8,6.6,9.6,2020-02-03
+S088,Gangubai Kathiawadi,Movie,Netflix,India,2017,Drama,U/A 13+,Movie: 110 min,6.3,8.0,5.1,2020-07-19
+S089,Jawan,TV Show,Netflix,India,2014,Action,U/A 13+,1 Season,7.2,9.1,14.2,2025-07-27
+S090,Dunki,TV Show,Netflix,U.S.A,2019,Comedy / Drama,PG-13,2 Seasons,9.2,9.4,3.0,2023-03-18
+S091,The Gray Man,TV Show,Netflix,United States,2020,Action,U/A 13+,2 Seasons,6.0,6.2,2.9,2022-07-31
+S092,Extraction,Movie,Netflix,,2017,Action,U/A 13+,Movie: 125 min,6.1,8.6,11.1,2023-12-14
+S093,Enola Holmes,TV Show,Netflix,United Kingdom,2024,Mystery,PG-13,1 Season,5.5,8.5,5.9,2022-06-16
+S094,Glass Onion,TV Show,Netflix,United States,2014,Mystery,U/A 13+,3 Seasons,5.9,5.0,9.2,2022-02-17
+S095,Red Notice,TV Show,Netflix,United States,2016,Action / Comedy,PG-13,3 Seasons,6.3,6.2,10.9,2022-10-23
+S096,The Adam Project,Movie,Netflix,United States,2020,Sci-Fi,U/A 16+,Movie: 110 min,6.4,8.9,2.7,2021-07-14
+S097,The Umbrella Academy,TV Show,Netflix,United States,2016,Fantasy,TV-14,3 Seasons,5.5,8.3,10.3,2021-02-01
+S098,Black Mirror,TV Show,Netflix,United Kingdom,2014,Sci-Fi,U/A 16+,1 Season,7.5,6.6,2.1,2020-06-10
+S099,Peaky Blinders,TV Show,Netflix,United Kingdom,2023,Crime / Drama,TV-MA,2 Seasons,7.5,8.6,9.6,2023-06-19
+S100,Vikings: Valhalla,TV Show,Netflix,Canada,2018,Historical Drama,TV-MA,1 Season,5.7,6.3,14.1,2024-12-10
+S101,The Witcher,Movie,Netflix,Poland,2017,Fantasy / Drama,TV-MA,Movie: 125 min,8.0,7.8,6.6,2020-05-16
+S102,Lupin,TV Show,Netflix,France,2018,comedy /drama,PG-13,2 Seasons,8.3,9.0,5.1,2024-02-03
+S103,You,TV Show,Netflix,United States,2024,Thriller / Drama,TV-MA,3 Seasons,8.8,4.6,11.6,2021-06-22
+S104,Dark,TV Show,Netflix,Germany,2024,,U/A 16+,3 Seasons,8.5,8.7,12.5,2021-01-04
+S105,Ozark,TV Show,Netflix,United States,2014,Crime / Drama,TV-14,2 Seasons,6.9,4.7,8.1,2023-04-23
+S106,The Good Place,TV Show,Netflix,United States,2019,Comedy,U/A 13+,1 Season,6.6,8.4,5.0,2023-08-31
+S107,The Queen's Gambit,TV Show,Netflix,United States,2022,Drama,TV-MA,3 Seasons,7.0,5.9,2.9,2024-08-28
+S108,One Piece,TV Show,Netflix,Japan,2017,Adventure,PG-13,1 Season,7.0,9.3,9.0,2021-12-20
+S109,The Glory,TV Show,Netflix,South Korea,2013,Drama,U/A 13+,1 Season,6.2,9.2,5.5,2022-04-02
+S110,All of Us Are Dead,Movie,Netflix,South Korea,2021,Horror / Drama,U/A 16+,Movie: 125 min,6.8,8.4,7.7,2021-06-25
+S111,Emily in Paris,Movie,Netflix,United States,2013,Comedy / Romance,U/A 16+,Movie: 110 min,8.8,5.4,2.6,2024-02-07
+S112,Lust Stories,TV Show,Netflix,India,2012,Drama,,2 Seasons,8.9,7.1,11.4,2025-12-14
+S113,Bulbbul,TV Show,Netflix,India,2017,Horror / Drama,U/A 16+,3 Seasons,5.8,7.8,6.3,2025-08-17
+S114,Darlings,Movie,Netflix,India,2022,Comedy / Drama,TV-14,Movie: 110 min,8.2,6.0,6.0,2023-01-21
+S115,Jaane Jaan,Movie,Netflix,India,2017,Mystery / Thriller,U/A 16+,Movie: 110 min,8.1,7.2,4.5,2021-11-04
+S116,Chor Nikal Ke Bhaga,TV Show,Netflix,,2022,Thriller,TV-MA,1 Season,7.8,6.0,9.1,2022-11-18
+S117,RRR,TV Show,Netflix,India,2016,Action,U/A 13+,3 Seasons,6.3,8.4,9.9,2025-05-27
+S118,Gangubai Kathiawadi,TV Show,Netflix,India,2019,Drama,U/A 16+,2 Seasons,7.1,5.5,8.2,2023-04-23
+S119,Jawan,TV Show,Netflix,India,2022,Action,TV-14,1 Season,6.6,7.8,10.1,2023-10-19
+S120,Dunki,TV Show,Netflix,India,2024,Comedy / Drama,TV-MA,1 Season,8.0,5.6,4.6,2021-04-16
+S121,The Gray Man,Movie,Netflix,United States,2012,Action,TV-MA,Movie: 110 min,9.1,7.5,12.0,2025-04-02
+S122,Extraction,TV Show,Netflix,United States,2018,Action,PG-13,2 Seasons,6.2,7.9,8.4,2020-11-04
+S123,Enola Holmes,Movie,Netflix,United Kingdom,2014,Mystery,TV-14,Movie: 110 min,8.8,8.7,13.5,2021-07-30
+S124,Glass Onion,Movie,Netflix,United States,2015,Mystery,TV-MA,Movie: 125 min,8.5,7.9,8.0,2022-07-13
+S125,Red Notice,Movie,Netflix,United States,2015,Action / Comedy,TV-14,Movie: 125 min,7.2,8.4,10.7,2024-06-15
+S126,The Adam Project,Movie,Netflix,United States,2021,Sci-Fi,U/A 13+,Movie: 125 min,9.0,8.9,10.0,2024-02-07
+S127,The Umbrella Academy,Movie,Netflix,United States,2018,Fantasy,PG-13,Movie: 110 min,7.1,5.3,13.2,2021-01-04
+S128,Black Mirror,Movie,Netflix,United Kingdom,2016,Sci-Fi,TV-MA,Movie: 110 min,8.6,5.9,12.1,2024-06-04
+S129,Peaky Blinders,TV Show,Netflix,United Kingdom,2022,,TV-MA,3 Seasons,6.5,4.9,5.7,2020-02-27
+S130,Vikings: Valhalla,Movie,Netflix,Canada,2017,Historical Drama,U/A 13+,Movie: 110 min,8.8,4.9,4.0,2022-12-19
+S131,The Witcher,Movie,Netflix,Poland,2023,Fantasy / Drama,TV-MA,Movie: 125 min,8.1,4.8,7.3,2026-01-06
+S132,Lupin,Movie,NETFLIX,France,2019,Crime / Mystery,U/A 16+,Movie: 125 min,5.7,8.6,7.1,2021-05-21
+S133,You,TV Show,Netflix,United States,2023,Thriller / Drama,TV-14,1 Season,8.7,8.3,6.9,2025-02-05
+S134,Dark,Movie,Netflix,Germany,2017,Sci-Fi / Mystery,U/A 13+,Movie: 110 min,8.3,8.7,14.4,2024-02-18
+S135,Ozark,TV Show,Netflix,United States,2020,Crime / Drama,PG-13,3 Seasons,8.5,8.9,8.3,2022-12-09
+S136,The Good Place,Movie,Netflix,United States,2018,Comedy,U/A 16+,Movie: 110 min,5.6,6.1,10.8,2024-04-09
+S137,The Queen's Gambit,Movie,Netflix,United States,2023,Drama,TV-MA,Movie: 125 min,8.6,9.0,14.7,2024-03-01
+S138,One Piece,Movie,Netflix,Japan,2012,Adventure,U/A 16+,Movie: 110 min,7.7,7.7,3.1,2021-03-19
+S139,The Glory,Movie,Netflix,South Korea,2014,Drama,U/A 16+,Movie: 110 min,6.2,5.8,6.3,2022-08-15
+S140,All of Us Are Dead,Movie,Netflix,South Korea,2017,Horror / Drama,,Movie: 110 min,8.3,6.4,11.8,2025-04-15
+S141,Emily in Paris,TV Show,Netflix,United States,2016,Comedy / Romance,TV-14,3 Seasons,7.2,8.2,2.7,2020-04-12
+S142,Lust Stories,TV Show,Netflix,India,2015,Drama,TV-14,2 Seasons,8.4,7.7,11.8,2023-09-05
+S143,Bulbbul,TV Show,Netflix,,2015,Horror / Drama,TV-14,1 Season,7.8,5.7,8.2,2022-06-25
+S144,Darlings,Movie,Netflix,India,2021,Comedy / Drama,TV-MA,Movie: 125 min,7.2,5.8,6.8,2020-09-15
+S145,Jaane Jaan,Movie,Netflix,India,2021,Mystery / Thriller,TV-14,Movie: 125 min,8.4,5.3,6.0,2025-03-16
+S146,Chor Nikal Ke Bhaga,TV Show,Netflix,India,2012,Thriller,U/A 13+,2 Seasons,7.6,8.9,6.9,2023-05-22
+S147,RRR,TV Show,Netflix,India,2013,Action,PG-13,3 Seasons,8.1,7.6,3.3,2024-07-30
+S148,Gangubai Kathiawadi,TV Show,Netflix,India,2022,Drama,PG-13,1 Season,8.5,8.4,9.4,2021-04-22
+S149,Jawan,TV Show,Netflix,India,2017,Action,PG-13,3 Seasons,7.1,6.3,8.6,2021-07-26
+S150,Dunki,Movie,Netflix,India,2012,Comedy / Drama,U/A 16+,Movie: 110 min,8.5,5.0,14.5,2020-07-04
+S151,The Gray Man,TV Show,Netflix,United States,2023,Action,TV-MA,3 Seasons,7.1,8.1,14.6,2020-06-01
+S152,Extraction,Movie,Netflix,United States,2021,Action,PG-13,Movie: 125 min,8.4,6.8,12.7,2023-05-31
+S153,Enola Holmes,Movie,Netflix,United Kingdom,2016,Mystery,U/A 13+,Movie: 110 min,8.7,8.6,3.1,2025-07-10
+S154,Glass Onion,Movie,Netflix,United States,2015,,U/A 16+,Movie: 110 min,7.6,7.8,6.4,2021-04-20
+S155,Red Notice,TV Show,Netflix,United States,2017,Action / Comedy,U A 13+,3 Seasons,7.3,6.2,5.4,2021-02-02
+S156,The Adam Project,TV Show,Netflix,United States,2021,Sci-Fi,U/A 13+,2 Seasons,7.6,7.0,4.5,2022-08-19
+S157,The Umbrella Academy,Movie,Netflix,United States,2023,Fantasy,U/A 16+,Movie: 110 min,7.3,8.2,11.0,2021-07-09
+S158,Black Mirror,TV Show,Netflix,United Kingdom,2019,Sci-Fi,TV-14,3 Seasons,5.8,5.6,11.0,2024-05-10
+S159,Peaky Blinders,Movie,Netflix,United Kingdom,2022,Crime / Drama,PG-13,Movie: 125 min,6.9,7.2,6.5,2025-02-01
+S160,Vikings: Valhalla,TV Show,Netflix,Canada,2017,Historical Drama,U/A 13+,1 Season,8.1,5.8,5.3,2024-02-28
+S161,The Witcher,TV Show,Netflix,Poland,2023,Fantasy / Drama,TV-MA,2 Seasons,6.7,8.1,14.4,2024-09-12
+S162,Lupin,Movie,Netflix,France,2015,Crime / Mystery,TV-MA,Movie: 125 min,8.2,5.9,9.7,2021-09-24
+S163,You,TV Show,Netflix,United States,2021,Thriller / Drama,U/A 13+,3 Seasons,9.1,8.6,5.9,2024-08-26
+S164,Dark,TV Show,Netflix,Germany,2014,Sci-Fi / Mystery,U/A 13+,1 Season,5.6,7.1,5.6,2021-02-09
+S165,Ozark,Movie,Netflix,United States,2020,Crime / Drama,U/A 13+,Movie: 110 min,8.1,5.1,13.3,2025-06-27
+S166,The Good Place,TV Show,Netflix,United States,2013,Comedy,TV-14,2 Seasons,7.6,6.8,7.7,2024-07-29
+S167,The Queen's Gambit,Movie,Netflix,United States,2012,Drama,,Movie: 110 min,9.0,6.8,12.7,2023-02-19
+S168,One Piece,Movie,Netflix,Japan,2019,Adventure,TV-14,Movie: 125 min,7.6,7.9,4.0,2020-05-14
+S169,The Glory,Movie,Netflix,South Korea,2016,Drama,TV-14,Movie: 125 min,9.2,5.1,11.9,2024-02-26
+S170,All of Us Are Dead,Movie,Netflix,South Korea,2021,Horror / Drama,PG-13,Movie: 110 min,6.3,7.1,7.9,2022-06-08
+S171,Emily in Paris,Movie,Netflix,United States,2016,Comedy / Romance,PG-13,Movie: 125 min,9.2,6.0,10.1,2024-12-21
+S172,Lust Stories,TV Show,Netflix,India,2023,Drama,TV-14,1 Season,9.0,5.5,4.7,2024-12-26
+S173,Bulbbul,Movie,Netflix,India,2014,Horror / Drama,TV-MA,Movie: 110 min,6.1,4.9,2.0,2022-08-25
+S174,Darlings,TV Show,Netflix,India,2023,Comedy / Drama,PG-13,3 Seasons,7.2,4.7,5.7,2024-01-25
+S175,Jaane Jaan,Movie,Netflix,India,2023,Mystery / Thriller,U/A 16+,Movie: 125 min,5.8,5.6,5.4,2021-02-10
+S176,Chor Nikal Ke Bhaga,TV Show,Netflix,India,2022,Thriller,TV-MA,3 Seasons,7.1,7.2,10.4,2024-02-13
+S177,RRR,Movie,Netflix,India,2014,Action,TV-14,Movie: 125 min,5.7,8.4,9.7,2024-01-09
+S178,Gangubai Kathiawadi,TV Show,Netflix,,2016,Drama,U/A 16+,3 Seasons,6.0,7.9,11.1,2020-09-05
+S179,Jawan,Movie,Netflix,India,2020,Action,PG-13,Movie: 110 min,7.3,4.9,2.5,2024-06-18
+S180,Dunki,Movie,Netflix,India,twenty twenty,Comedy / Drama,U/A 13+,Movie: 125 min,7.7,4.6,5.0,2023-02-04
+S181,The Gray Man,TV Show,Netflix,United States,2021,Action,TV-14,1 Season,9.2,7.8,5.5,2022-02-16
+S182,Extraction,TV Show,Netflix,United States,2024,Action,TV-MA,2 Seasons,7.2,7.7,13.9,2021-05-15
+S183,Enola Holmes,TV Show,Netflix,United Kingdom,2021,Mystery,U/A 16+,3 Seasons,7.8,6.9,3.2,2025-02-05
+S184,Glass Onion,Movie,Netflix,United States,2018,Mystery,U/A 13+,Movie: 110 min,6.7,5.0,4.1,2021-01-10
+S185,Red Notice,Movie,Netflix,United States,2023,Action / Comedy,U/A 16+,Movie: 125 min,6.6,9.1,12.6,2022-05-18
+S186,The Adam Project,Movie,Netflix,United States,2012,Sci-Fi,U/A 16+,Movie: 110 min,5.8,5.7,3.5,2020-03-28
+S187,The Umbrella Academy,TV Show,Netflix,United States,2020,Fantasy,TV-14,2 Seasons,7.9,7.2,7.4,2020-07-26
+S188,Black Mirror,TV Show,Netflix,United Kingdom,2020,Sci-Fi,U/A 13+,1 Season,7.8,6.9,7.7,2023-09-28
+S189,Peaky Blinders,Movie,Netflix,United Kingdom,2015,,U/A 13+,Movie: 110 min,7.5,9.0,7.7,2022-09-24
+S190,Vikings: Valhalla,TV Show,Netflix,Canada,2013,Historical Drama,TV-14,2 Seasons,9.1,7.5,5.1,2021-05-30
+S191,The Witcher,TV Show,Netflix,Poland,2016,Fantasy / Drama,PG-13,1 Season,5.6,6.5,4.9,2022-04-20
+S192,Lupin,TV Show,Netflix,France,2019,Crime / Mystery,TV-14,3 Seasons,7.9,5.3,14.1,2020-10-08
+S193,You,Movie,Netflix,United States,2020,Thriller / Drama,U/A 13+,Movie: 110 min,7.0,6.9,8.1,2022-04-28
+S194,Dark,TV Show,Netflix,Germany,2020,Sci-Fi / Mystery,TV-MA,2 Seasons,6.9,9.0,8.6,2022-06-03
+S195,Ozark,Movie,Netflix,United States,2013,Crime / Drama,U/A 13+,Movie: 125 min,8.4,8.7,6.4,2022-08-12
+S001,The Great Indian Kapil Show,TV Show,Netflix,India,2024,Talk Show,U/A 13+,3 Seasons,7.2,8.8,12.4,2025-07-21
+S002,Indian Idol,TV Show,Sony Entertainment Television,India,2004,Reality / Singing,U,15 Seasons,6.8,9.1,14.2,2020-05-31
+S003,Lock Upp,TV Show,Netflix,India,2022,Reality / Competition,U/A 16+,1 Season,6.2,8.4,10.8,2021-06-01
+S026,kaun banega crorepati,TV Show,Sony ent. television,India,2000,Quiz Show,U,16 Seasons,7.8,8.9,13.8,2020-05-27
+S041,The Witcher,TV Show,Netflix,Poland,2021 ,Fantasy / Drama,TV-14,1 Season,5.6,5.8,4.9,2020-08-17
+X001,Breaking Bad,TV Show,Netflix,United States,2008,Crime / Drama,TV-14,Movie: 105 min,7.7,6.7,11.2,2025-06-18
+X002,Better Call Saul,TV Show,Netflix,United States,2012,Crime / Drama,PG-13,Movie: 105 min,7.3,4.1,8.3,2020-04-14
+X003,The Office,TV Show,Peacock / Netflix (region-dependent),United States,2013,Comedy,U/A 13+,Movie: 105 min,7.4,9.7,4.5,2020-08-17
+X004,Friends,TV Show,Max / Netflix (region-dependent),United States,2008,Comedy,PG-13,Movie: 105 min,8.6,8.1,3.0,2023-12-02
+X005,  breaking bad ,TV Show,Max,USA ,2009,Drama / Sci-Fi,TV-MA,2 Seasons,6.3,8.7,6.0,2023-01-28
+X006,Game of Thrones,TV Show,Max,,2022,Fantasy / Drama,TV-14,2 Seasons,9.0,6.5,2.9,2020-12-01
+X007,The Boys,TV Show,Prime Video,United States,2020,Action / Drama,TV-MA,2 Seasons,7.2,8.5,16.3,2022-09-17
+X008,Reacher,TV Show,Prime Video,United States,2011,Action / Thriller,U/A 13+,2 Seasons,7.1,8.7,8.0,2020-08-29
+X009,The Marvelous Mrs. Maisel,TV Show,Prime Video,United States,2021,Comedy / Drama,U,1 Season,7.1,6.0,9.6,2021-07-13
+X010,The Bear,TV Show,Hulu / Disney+ (region-dependent),United States,2007,Comedy / Drama,TV-14,Movie: 105 min,8.8,6.4,13.3,2020-11-27
+X011,Only Murders in the Building,TV Show,Hulu / Disney+ (region-dependent),United States,2015,Mystery / Comedy,TV-14,1 Season,9.1,9.2,10.3,2021-01-05
+X012,The Mandalorian,TV Show,Disney+,United States,2020,,TV-MA,3 Seasons,6.4,4.3,6.3,2021-07-12
+X013,Loki,TV Show,Disney+,United States,2013,Fantasy / Sci-Fi,TV-14,Movie: 105 min,7.8,7.7,4.1,2022-04-21
+X014,WandaVision,TV Show, netflix ,United States,2024,Crime/drama ,TV-MA,Movie: 105 min,9.3,7.8,18.0,2024-04-19
+X015,The Simpsons,TV Show,Disney+,United States,2004,Animation / Comedy,U/A 16+,1 Season,7.9,5.5,7.7,2022-03-16
+X016,Modern Family,TV Show,Hulu / Disney+ (region-dependent),United States,2009,Comedy,U/A 16+,3 Seasons,7.2,6.4,7.9,2025-07-23
+X017,Sherlock,TV Show,BBC / Netflix (region-dependent),United Kingdom,2009,Mystery / Crime,U/A 13+,Movie: 105 min,6.6,7.9,3.0,2025-09-29
+X018,Doctor Who,TV Show,BBC,United Kingdom,2015,Sci-Fi / Adventure,PG-13,3 Seasons,7.9,5.9,10.2,2024-05-01
+X019,Downton Abbey,TV Show,ITV / Netflix (region-dependent),United Kingdom,2022,Historical Drama,,4 Seasons,8.5,4.3,13.5,2021-05-11
+X020,Top Gear,TV Show,BBC,United Kingdom,2001,Reality / Automotive,U/A 13+,2 Seasons,7.4,8.5,6.9,2020-01-01
+X021,Blackadder,TV Show,BBC,United Kingdom,2016,Comedy,U/A 16+,3 Seasons,8.0,4.0,1.6,2025-11-03
+X022,The IT Crowd,TV Show,Channel 4,United Kingdom,2023,Comedy,TV-14,2 Seasons,7.8,8.0,8.0,2021-09-11
+X023,Sex Education,TV Show,Netflix,,2019,Comedy / Drama,TV-14,1 Season,7.9,7.1,5.2,2021-01-20
+X024,Heartstopper,TV Show,Netflix,United Kingdom,2021,Romance / Drama,U/A 16+,1 Season,8.0,9.7,15.4,2022-06-14
+X025,Fleabag,TV Show,Prime Video,United Kingdom,2022,Comedy / Drama,U,2 Seasons,6.3,9.0,15.2,2022-04-30
+X026,The Bridge,TV Show,SVT / DR,Sweden / Denmark,2008,Crime / Mystery,U,1 Season,6.4,8.9,13.3,2022-05-28
+X027,The Chestnut Man,TV Show,Netflix,Denmark,2023,Crime / Thriller,TV-MA,4 Seasons,9.2,5.1,10.5,2020-03-09
+X028,Borgen,TV Show,Netflix,South Krea,2003,Political Drama,TV-MA,2 Seasons,5.7,9.6,5.5,2021-12-18
+X029,Rita,TV Show,Netflix,Denmark,2002,Comedy / Drama,U/A 13+,4 Seasons,6.3,7.5,13.8,2021-02-23
+X030,Lilyhammer,TV Show,Netflix,Norway,2013,Crime / Comedy,PG-13,2 Seasons,6.8,6.4,16.8,2021-11-08
+X031,Ragnarok,TV Show,Netflix,Norway,2007,Fantasy / Drama,U/A 13+,Movie: 105 min,6.3,6.6,12.4,2024-11-06
+X032,Occupied,TV Show,Viaplay,Norway,2014,Political Thriller,TV-MA,1 Season,7.6,9.8,15.1,2021-01-19
+X033,The Rain,TV Show,Netflix,Denmark,2001,Sci-Fi / Drama,U/A 13+,2 Seasons,6.7,8.4,10.9,2023-06-19
+X034,Trapped,TV Show,RÚV,Iceland,2011,Crime / Mystery,TV-14,4 Seasons,9.0,5.9,12.5,2023-04-23
+X035,Katla,TV Show,Netflix,Iceland,2019,Sci-Fi / Mystery,U/A 13+,1 Season,5.8,8.9,15.5,2025-12-27
+X036,Dark Winds,TV Show,AMC,United States,2004,Crime / Drama,U,1 Season,7.0,6.4,1.9,2022-10-22
+X037,Lupin,TV Show,Netflix,France,2020,,PG-13,Movie: 105 min,8.2,8.6,15.1,2021-09-06
+X038,Call My Agent!,TV Show,Netflix,France,2008,Comedy / Drama,PG-13,3 Seasons,8.0,6.4,14.1,2020-03-22
+X039,The Bureau,TV Show,Canal+,France,2001,Spy / Thriller,U/A 13+,3 Seasons,6.5,8.4,11.5,2025-10-12
+X040,Marseille,TV Show,Netflix,France,2024,Political Drama,U/A 13+,Movie: 105 min,6.4,6.5,3.1,2021-03-06
+X041,Money Heist: Korea,TV Show,Netflix,South Korea,2021,Crime / Thriller,U,Movie: 105 min,6.3,8.9,8.9,2021-04-07
+X042,Crash Landing on You,TV Show,Netflix (region-dependent),South Korea,2020 ,Romance / Drama,U/A 16+,2 Seasons,9.2,4.1,5.1,2025-10-16
+X043,Extraordinary Attorney Woo,TV Show,Netflix (region-dependent),South Korea,2023,Legal / Drama,U/A 13+,Movie: 105 min,6.0,7.0,16.2,2024-04-10
+X044,Kingdom,TV Show,Netflix,South Korea,2007,Historical / Thriller,,3 Seasons,7.5,8.2,11.3,2023-11-09
+X045,Hospital Playlist,TV Show,Netflix (region-dependent),South Korea,2012,Medical / Drama,U/A 13+,3 Seasons,8.3,6.8,17.7,2023-12-31
+X046,Reply 1988,TV Show,Netflix (region-dependent),South Korea,2010,Comedy / Drama,U/A 16+,3 Seasons,6.3,6.1,4.6,2022-01-31
+X047,The Good Bad Mother,TV Show,Netflix (region-dependent),South Korea,2007,Drama,U/A 13+,Movie: 105 min,9.3,6.7,10.2,2020-09-24
+X048,Alice in Borderland,TV Show,Netflix,,2007,Thriller / Sci-Fi,TV-MA,2 Seasons,5.5,5.0,7.6,2025-06-07
+X049,Midnight Diner: Tokyo Stories,TV Show,Netflix,Japan,2002,Drama,U/A 16+,Movie: 105 min,5.9,8.9,9.8,2021-08-06
+X050,The Makanai,TV Show,Netflix,Japan,2019,Drama,U,4 Seasons,7.6,8.6,13.3,2021-02-24
+X051,First Love,TV Show,Netflix,Japan,2024,Romance / Drama,PG-13,1 Season,7.0,6.2,4.3,2021-08-25
+X052,The Naked Director,TV Show,Netflix,Japan,2010,Drama,U,Movie: 105 min,7.1,7.6,3.3,2022-02-16
+X053,The Journalist,TV Show,Netflix,Japan,2022,Political Thriller,U/A 16+,1 Season,8.0,7.5,12.5,2023-07-29
+X054,The Glory of the Special Forces,TV Show,Tencent Video,China,2016,Action / Drama,TV-MA,4 Seasons,8.6,4.5,7.0,2020-10-13
+X055,Reset,TV Show,Tencent Video,China,2003,Sci-Fi / Mystery,TV-14,Movie: 105 min,7.4,7.9,10.7,2022-01-03
+X056,The Untamed,TV Show,Tencent Video,China,2016,Fantasy / Drama,TV 14,1 Season,8.6,7.2,13.0,2021-05-18
+X057,Nirvana in Fire,TV Show,Youku,China,2016,Historical Drama,U/A 13+,3 Seasons,6.1,5.6,3.0,2025-07-23
+X058,Go Ahead,TV Show,Hunan TV,China,2025,Family / Drama,U,4 Seasons,8.8,8.9,2.2,2020-01-06
+X059,The Longest Day in Chang'an,TV Show,Youku,China,2015,Historical / Thriller,TV-14,4 Seasons,5.6,9.5,12.6,2020-04-11
+X060,Fauda,TV Show,Netflix (region-dependent),Israel,2022,,TV-14,1 Season,7.7,4.9,6.5,2025-07-22
+X061,Shtisel,TV Show,Netflix (region-dependent),Israel,2015,Drama,U/A 16+,2 Seasons,7.5,5.4,14.4,2021-02-22
+X062,Tehran,TV Show,Apple TV+,Israel,2024,Spy / Thriller,TV-MA,Movie: 105 min,8.3,8.5,18.0,2020-11-17
+X063,The Club,TV Show,Netflix,Turkey,2008,Drama,U/A 13+,2 Seasons,9.3,8.7,17.1,2020-01-01
+X064,The Protector,TV Show,Netflix,Turkey,2004,Fantasy / Action,TV-MA,4 Seasons,5.9,9.1,10.5,2025-04-01
+X065,Ethos,TV Show,Netflix,Turkey,2005,Drama,U/A 13+,2 Seasons,7.3,9.3,17.4,2020-02-03
+X066,The Gift,TV Show,Netflix,Turkey,2024,Fantasy / Drama,TV-14,2 Seasons,8.2,8.0,8.6,2022-08-20
+X067,Dirilis: Ertugrul,TV Show,TRT 1,Turkey,2005,Historical Drama,TV-MA,4 Seasons,8.7,9.0,8.3,2023-10-04
+X068,Magnificent Century,TV Show,Show TV,Turkey,2011,Historical Drama,,3 Seasons,7.7,7.9,6.6,2022-05-27
+X069,El Ministerio del Tiempo,TV Show,RTVE,Spain,2025,Sci-Fi / Adventure,TV-MA,1 Season,6.0,8.8,1.9,2024-11-15
+X070,Elite,TV Show,Netflix,U.K.,2000,Teen Drama / Mystery,U/A 16+,3 Seasons,7.8,7.4,14.4,2025-08-19
+X071,Cable Girls,TV Show,Netflix,Spain,2001,Historical Drama,PG-13,3 Seasons,8.4,4.6,14.9,2023-07-27
+X072,Vis a Vis,TV Show,Antena 3,,2022,Crime / Drama,TV-MA,2 Seasons,8.4,6.8,4.4,2024-02-16
+X073,The Snow Girl,TV Show,Netflix,Spain,2019,Mystery / Thriller,U,2 Seasons,6.4,5.7,15.3,2025-11-19
+X074,The Cook of Castamar,TV Show,Netflix,Spain,2013,Historical Romance,U/A 13+,1 Season,8.1,4.4,7.9,2023-05-16
+X075,Dark Desire,TV Show,Netflix,Mexico,2017,Thriller / Drama,TV-14,3 Seasons,8.3,4.7,12.0,2021-04-14
+X076,Club de Cuervos,TV Show,Netflix,Mexico,2004,Comedy / Drama,TV-MA,1 Season,8.4,8.5,5.4,2024-02-05
+X077,Who Killed Sara?,TV Show,Netflix,Mexico,2014,Mystery / Thriller,U/A 16+,Movie: 105 min,8.7,7.7,16.0,2024-01-31
+X078,The House of Flowers,TV Show,Netflix,Mexico,2012,Comedy / Drama,U/A 13+,Movie: 105 min,6.9,4.7,7.1,2024-02-29
+X079,Narcos: Mexico,TV Show,Netflix,Mexico,2012,Crime / Drama,U/A 16+,3 Seasons,6.0,4.3,10.1,2024-03-26
+X080,3%,TV Show,Netflix,Brazil,2011,Sci-Fi / Thriller,U/A 16+,Movie: 105 min,7.5,5.1,10.2,2022-04-19
+X081,"Good Morning, Veronica",TV Show,Netflix,Brazil,2006,,TV-14,Movie: 105 min,6.5,7.2,15.6,2023-12-17
+X082,Invisible City,TV Show,Netflix,Brazil,2014,Fantasy / Mystery,U/A 16+,4 Seasons,7.0,8.6,16.5,2024-06-15
+X083,The Mechanism,TV Show,Netflix,Brazil,2009,Crime / Drama,U/A 16+,Movie: 105 min,9.0,7.5,6.9,2023-08-09
+X084,Sintonia,TV Show,Netflix,Brazil,2007,Sci fi / mystery,TV-14,3 Seasons,7.9,9.3,2.7,2025-02-12
+X085,Lupin the Third,TV Show,Various,Japan,2021,Animation / Adventure,U,Movie: 105 min,7.7,6.3,1.6,2023-08-28
+X086,The Great British Bake Off,TV Show,Channel 4,United Kingdom,2002,Cooking Reality,U,1 Season,6.8,6.3,1.8,2022-06-24
+X087,MasterChef Australia,TV Show,Network 10,Australia,2005,Cooking Reality,U/A 16+,2 Seasons,5.8,4.3,14.7,2022-04-25
+X088,Bluey,TV Show,Disney+,Australia,2017,Animation / Family,U,1 Season,7.2,4.8,15.0,2024-01-24
+X089,Wentworth,TV Show,Netflix (region-dependent),,2025,Crime / Drama,U,2 Seasons,8.7,7.0,6.4,2024-11-07
+X090,Please Like Me,TV Show,ABC,Australia,2015,Comedy / Drama,U/A 13+,2 Seasons,8.0,4.9,8.9,2020-07-28
+X091,The Twelve,TV Show,Stan,Australia,2008,Legal / Drama,U/A 16+,3 Seasons,7.8,9.4,4.0,2022-11-26
+X092,Glitch,TV Show,ABC / Netflix (region-dependent),Australia,2000,Sci-Fi / Drama,TV-MA,2 Seasons,7.7,8.8,17.6,2024-01-06
+X093,Underbelly,TV Show,Nine Network,Australia,2015,Crime / Drama,TV-14,2 Seasons,7.1,5.8,14.6,2022-11-09
+X094,The Family Law,TV Show,SBS,Australia,2006,Comedy / Drama,U/A 13+,2 Seasons,9.1,4.6,7.3,2025-10-15
+X095,The Bridge Australia,TV Show,NETFLIX,Australia,2012,Reality / Competition,U/A 16+,1 Season,6.8,8.1,10.4,2021-08-12
+S001,The Great Indian Kapil Show,TV Show,Netflix,India,2024,Talk Show,U/A 13+,3 Seasons,7.2,8.8,12.4,2025-07-21
+S002,Indian Idol,TV Show,Sony Entertainment Television,India,2004,Reality / Singing,U,15 Seasons,6.8,9.1,14.2,2020-05-31
+S003,Lock Upp,TV Show,Netflix,India,2022,Reality / Competition,U/A 16+,1 Season,6.2,8.4,10.8,2021-06-01
+S041,The Witcher,TV Show,Netflix,Poland,2021 ,Fantasy / Drama,TV-14,1 Season,5.6,5.8,4.9,2020-08-17
+X005,  breaking bad ,TV Show,Max,USA ,2009,Drama / Sci-Fi,TV-MA,2 Seasons,6.3,8.7,6.0,2023-01-28
